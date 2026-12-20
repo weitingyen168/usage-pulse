@@ -6,11 +6,10 @@ A **zero-dependency** Python CLI that turns a messy product-usage events CSV int
 a one-screen **weekly health report** — cleaning the data, computing
 session-weighted metrics per workflow, and flagging changes worth investigating.
 
-> Why this repo stands out: the interesting part of a usage report isn't the
-> averages, it's being **honest about the data**. This tool shows its work —
-> every row it drops or excludes is listed — and it session-weights everything
-> so a tiny, noisy day can't swing the headline number. Pure standard library,
-> fully tested, works out of the box on generated sample data.
+**Design choices:** every dropped or excluded row is listed in the report, so
+the reader can judge the cleaning, and metrics are session-weighted, so a
+5-session day can't swing the number as much as a 500-session day. Standard
+library only, so it runs anywhere Python does.
 
 ## What it reports
 
